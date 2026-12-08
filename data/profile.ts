@@ -33,7 +33,7 @@ export const profile: Profile = {
   location: "Indore, India",
   phone: "+91 9827151676",
   email: "Piyushramawat09@gmail.com",
-  // TODO: Replace with a real headshot in /public/images/profile.jpg (GitHub avatar exists at https://avatars.githubusercontent.com/u/100671016?v=4)
+  // TODO: Add your real portrait photo in /public/images/profile.jpg when ready
   avatarUrl: "TODO: Add profile photo path (e.g., /images/profile.jpg)",
   summary:
     "React Native Developer with 3+ years of experience building and shipping cross-platform mobile applications across security, logistics, warehouse operations, rental, and e-commerce domains. Skilled in JavaScript, TypeScript, React Native, React.js, Next.js, Redux Toolkit, and REST API integration, with hands-on delivery of customer- and operations-facing workflows, real-time features, and production Android and iOS releases using Android Studio and Xcode.",
